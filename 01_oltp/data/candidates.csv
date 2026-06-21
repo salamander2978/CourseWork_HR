@@ -1,0 +1,61 @@
+email,first_name,last_name,phone,source,location_city,location_country,region,created_date,skills
+pavel.nguyen0@mail.com,Pavel,Nguyen,+1-555-1605,Referral,New York,United States,AMER,2024-09-16,Leadership:Soft Skill:Expert:0|MongoDB:Database:Advanced:4
+mateo.silva1@mail.com,Mateo,Silva,+1-555-7724,Job Board,New York,United States,AMER,2024-09-07,Kubernetes:Tool:Expert:7|Go:Programming:Advanced:7|React:Framework:Beginner:10|MongoDB:Database:Advanced:9|Spring:Framework:Expert:10
+lucas.garcia2@mail.com,Lucas,Garcia,+1-555-5262,Company Website,Austin,United States,AMER,2024-09-20,Spring:Framework:Beginner:8|Java:Programming:Intermediate:5|Figma:Tool:Intermediate:1|Python:Programming:Expert:1|AWS:Cloud:Expert:1
+olivia.andersson3@mail.com,Olivia,Andersson,+1-555-2844,LinkedIn,Berlin,Germany,EMEA,2024-10-05,Kubernetes:Tool:Beginner:11|SQL:Database:Beginner:10|Java:Programming:Intermediate:8|Go:Programming:Advanced:8|Figma:Tool:Expert:3
+sofia.walsh4@mail.com,Sofia,Walsh,+1-555-1102,LinkedIn,New York,United States,AMER,2024-10-28,SQL:Database:Beginner:12|Power BI:Tool:Beginner:3|Spring:Framework:Beginner:8|JavaScript:Programming:Intermediate:10
+lucas.patel5@mail.com,Lucas,Patel,+1-555-4359,Job Board,London,United Kingdom,EMEA,2024-11-15,Power BI:Tool:Expert:5|Spring:Framework:Advanced:11|Django:Framework:Intermediate:2|Kubernetes:Tool:Beginner:7|AWS:Cloud:Beginner:9
+olivia.fischer6@mail.com,Olivia,Fischer,+1-555-7846,LinkedIn,Warsaw,Poland,EMEA,2024-09-15,ETL:Data:Beginner:3|Power BI:Tool:Intermediate:9|Kubernetes:Tool:Beginner:2
+ingrid.silva7@mail.com,Ingrid,Silva,+1-555-4798,Referral,Berlin,Germany,EMEA,2024-11-08,SQL:Database:Beginner:11|Go:Programming:Beginner:7|Docker:Tool:Intermediate:0
+mateo.garcia8@mail.com,Mateo,Garcia,+1-555-9577,Recruiter Outreach,Berlin,Germany,EMEA,2024-12-02,Kubernetes:Tool:Expert:12|Leadership:Soft Skill:Beginner:3|React:Framework:Beginner:12|Power BI:Tool:Expert:1
+mia.larsson9@mail.com,Mia,Larsson,+1-555-5980,Recruiter Outreach,London,United Kingdom,EMEA,2024-06-21,Communication:Soft Skill:Expert:4|Kubernetes:Tool:Intermediate:10|Java:Programming:Beginner:0|Leadership:Soft Skill:Beginner:11|Go:Programming:Beginner:9
+mateo.rossi10@mail.com,Mateo,Rossi,+1-555-4352,University Fair,London,United Kingdom,EMEA,2024-10-12,PostgreSQL:Database:Beginner:3|Machine Learning:Data:Expert:2|MongoDB:Database:Expert:2|Problem Solving:Soft Skill:Advanced:6
+lucas.andersson11@mail.com,Lucas,Andersson,+1-555-6042,Job Board,Singapore,Singapore,APAC,2024-11-30,SQL:Database:Expert:11|ETL:Data:Beginner:9|Figma:Tool:Expert:4
+sofia.wang12@mail.com,Sofia,Wang,+1-555-5581,Job Board,Berlin,Germany,EMEA,2024-09-17,AWS:Cloud:Intermediate:9|Figma:Tool:Beginner:2|Kubernetes:Tool:Advanced:7|SQL:Database:Beginner:4
+liam.lee13@mail.com,Liam,Lee,+1-555-6241,LinkedIn,Berlin,Germany,EMEA,2024-12-06,Java:Programming:Intermediate:8|Leadership:Soft Skill:Advanced:7|SQL:Database:Advanced:5|React:Framework:Advanced:3|AWS:Cloud:Intermediate:3
+olivia.garcia14@mail.com,Olivia,Garcia,+1-555-4580,Company Website,New York,United States,AMER,2024-11-19,MongoDB:Database:Expert:3|Problem Solving:Soft Skill:Intermediate:0|Java:Programming:Beginner:6|SQL:Database:Expert:2|PostgreSQL:Database:Expert:12
+pavel.andersson15@mail.com,Pavel,Andersson,+1-555-4673,LinkedIn,Toronto,Canada,AMER,2024-09-21,Go:Programming:Expert:5|Docker:Tool:Expert:7
+lucas.rossi16@mail.com,Lucas,Rossi,+1-555-7975,Company Website,Toronto,Canada,AMER,2024-12-16,AWS:Cloud:Intermediate:5|Java:Programming:Expert:5
+noah.sato17@mail.com,Noah,Sato,+1-555-3552,Recruiter Outreach,Bangalore,India,APAC,2024-06-10,JavaScript:Programming:Advanced:4|Java:Programming:Beginner:12
+sofia.smith18@mail.com,Sofia,Smith,+1-555-1022,University Fair,London,United Kingdom,EMEA,2025-01-11,Communication:Soft Skill:Expert:5|Spring:Framework:Expert:4|Java:Programming:Advanced:6|React:Framework:Expert:8
+felix.smith19@mail.com,Felix,Smith,+1-555-3149,Company Website,New York,United States,AMER,2024-09-12,Figma:Tool:Expert:8|Python:Programming:Advanced:9|AWS:Cloud:Advanced:4|Java:Programming:Beginner:10
+sara.nowak20@mail.com,Sara,Nowak,+1-555-7422,Referral,Bangalore,India,APAC,2024-08-19,Leadership:Soft Skill:Beginner:2|Figma:Tool:Advanced:1|React:Framework:Advanced:11|SQL:Database:Intermediate:11|ETL:Data:Intermediate:4
+amelia.dubois21@mail.com,Amelia,Dubois,+1-555-3107,Recruiter Outreach,Bangalore,India,APAC,2024-10-06,Leadership:Soft Skill:Expert:8|Machine Learning:Data:Intermediate:1|Java:Programming:Advanced:3|Communication:Soft Skill:Advanced:10
+yuki.sato22@mail.com,Yuki,Sato,+1-555-5187,Company Website,Berlin,Germany,EMEA,2024-06-26,Problem Solving:Soft Skill:Intermediate:12|Power BI:Tool:Beginner:4
+greta.walsh23@mail.com,Greta,Walsh,+1-555-7931,LinkedIn,Toronto,Canada,AMER,2025-01-19,Kubernetes:Tool:Beginner:9|Go:Programming:Advanced:0|Leadership:Soft Skill:Expert:0|Spring:Framework:Advanced:0|Machine Learning:Data:Expert:10
+marcus.wang24@mail.com,Marcus,Wang,+1-555-1587,LinkedIn,Toronto,Canada,AMER,2024-07-21,Python:Programming:Advanced:10|SQL:Database:Intermediate:3|Problem Solving:Soft Skill:Expert:11|Figma:Tool:Expert:4|AWS:Cloud:Advanced:1
+nadia.costa25@mail.com,Nadia,Costa,+1-555-3078,LinkedIn,Singapore,Singapore,APAC,2024-07-03,Communication:Soft Skill:Beginner:11|React:Framework:Beginner:3|Python:Programming:Beginner:10|MongoDB:Database:Intermediate:11
+hugo.okafor26@mail.com,Hugo,Okafor,+1-555-1589,LinkedIn,New York,United States,AMER,2024-11-25,Python:Programming:Expert:4|ETL:Data:Expert:0|Go:Programming:Expert:12|Django:Framework:Expert:0
+chen.johnson27@mail.com,Chen,Johnson,+1-555-6560,Referral,Berlin,Germany,EMEA,2024-09-28,Go:Programming:Expert:10|SQL:Database:Advanced:9|PostgreSQL:Database:Advanced:5|MongoDB:Database:Intermediate:4|Figma:Tool:Advanced:3
+amelia.okafor28@mail.com,Amelia,Okafor,+1-555-1894,University Fair,Berlin,Germany,EMEA,2025-01-16,Python:Programming:Beginner:3|Communication:Soft Skill:Intermediate:4|SQL:Database:Beginner:2
+greta.patel29@mail.com,Greta,Patel,+1-555-1663,Recruiter Outreach,Berlin,Germany,EMEA,2024-06-02,Power BI:Tool:Advanced:9|Leadership:Soft Skill:Advanced:8|Communication:Soft Skill:Expert:2|Django:Framework:Intermediate:2
+mateo.haddad30@mail.com,Mateo,Haddad,+1-555-3648,Referral,Bangalore,India,APAC,2024-09-30,AWS:Cloud:Beginner:7|SQL:Database:Advanced:4|Docker:Tool:Intermediate:9
+elena.ivanov31@mail.com,Elena,Ivanov,+1-555-1549,Recruiter Outreach,Toronto,Canada,AMER,2025-01-05,PostgreSQL:Database:Intermediate:10|MongoDB:Database:Advanced:1|SQL:Database:Beginner:0
+lucas.dubois32@mail.com,Lucas,Dubois,+1-555-2144,Referral,London,United Kingdom,EMEA,2024-09-30,Power BI:Tool:Advanced:4|Communication:Soft Skill:Beginner:12|Machine Learning:Data:Expert:3|Docker:Tool:Beginner:7
+omar.dubois33@mail.com,Omar,Dubois,+1-555-5915,Referral,Berlin,Germany,EMEA,2024-06-25,AWS:Cloud:Advanced:5|Power BI:Tool:Expert:5|Kubernetes:Tool:Advanced:4
+diego.reyes34@mail.com,Diego,Reyes,+1-555-8262,Job Board,Bangalore,India,APAC,2024-08-31,Machine Learning:Data:Beginner:10|AWS:Cloud:Expert:6|MongoDB:Database:Intermediate:10|ETL:Data:Beginner:7
+priya.kim35@mail.com,Priya,Kim,+1-555-8833,Job Board,New York,United States,AMER,2024-09-22,Leadership:Soft Skill:Intermediate:2|Kubernetes:Tool:Advanced:7|Problem Solving:Soft Skill:Advanced:4|Docker:Tool:Intermediate:8|JavaScript:Programming:Beginner:6
+noah.reyes36@mail.com,Noah,Reyes,+1-555-6819,Company Website,Warsaw,Poland,EMEA,2024-12-18,JavaScript:Programming:Expert:11|SQL:Database:Intermediate:1
+ingrid.smith37@mail.com,Ingrid,Smith,+1-555-2789,University Fair,London,United Kingdom,EMEA,2024-10-12,Python:Programming:Advanced:8|Power BI:Tool:Expert:2|Java:Programming:Beginner:1|Go:Programming:Advanced:11|Machine Learning:Data:Beginner:5
+emma.nguyen38@mail.com,Emma,Nguyen,+1-555-4391,Recruiter Outreach,Berlin,Germany,EMEA,2024-07-31,React:Framework:Intermediate:11|SQL:Database:Expert:7|JavaScript:Programming:Intermediate:1
+pavel.silva39@mail.com,Pavel,Silva,+1-555-8277,Job Board,Toronto,Canada,AMER,2024-06-02,Figma:Tool:Beginner:2|MongoDB:Database:Expert:0|Communication:Soft Skill:Intermediate:5|Problem Solving:Soft Skill:Intermediate:2
+pavel.andersson40@mail.com,Pavel,Andersson,+1-555-1042,Referral,Bangalore,India,APAC,2024-06-24,Kubernetes:Tool:Intermediate:10|Java:Programming:Beginner:5|Django:Framework:Expert:6|Spring:Framework:Expert:9
+olivia.costa41@mail.com,Olivia,Costa,+1-555-6969,Job Board,Toronto,Canada,AMER,2024-09-12,PostgreSQL:Database:Beginner:9|Go:Programming:Intermediate:2
+viktor.dubois42@mail.com,Viktor,Dubois,+1-555-6562,LinkedIn,Singapore,Singapore,APAC,2024-06-06,MongoDB:Database:Expert:10|Problem Solving:Soft Skill:Advanced:9
+pavel.nguyen43@mail.com,Pavel,Nguyen,+1-555-4441,Job Board,Toronto,Canada,AMER,2024-06-20,SQL:Database:Intermediate:5|Machine Learning:Data:Intermediate:12
+greta.brown44@mail.com,Greta,Brown,+1-555-6720,University Fair,Toronto,Canada,AMER,2024-07-21,Django:Framework:Advanced:0|MongoDB:Database:Beginner:4|SQL:Database:Advanced:12|Kubernetes:Tool:Intermediate:8
+hugo.kim45@mail.com,Hugo,Kim,+1-555-4817,LinkedIn,Singapore,Singapore,APAC,2024-10-09,Java:Programming:Intermediate:1|MongoDB:Database:Advanced:0|PostgreSQL:Database:Advanced:10|AWS:Cloud:Intermediate:2|Machine Learning:Data:Beginner:11
+amelia.smith46@mail.com,Amelia,Smith,+1-555-4749,University Fair,Bangalore,India,APAC,2024-09-07,Java:Programming:Beginner:0|Kubernetes:Tool:Expert:0|AWS:Cloud:Beginner:4|Machine Learning:Data:Intermediate:8
+anna.haddad47@mail.com,Anna,Haddad,+1-555-7321,Recruiter Outreach,Singapore,Singapore,APAC,2024-08-19,Communication:Soft Skill:Advanced:3|MongoDB:Database:Beginner:3|Docker:Tool:Advanced:0|SQL:Database:Beginner:7
+elena.okafor48@mail.com,Elena,Okafor,+1-555-6867,Referral,Berlin,Germany,EMEA,2025-01-09,Go:Programming:Advanced:5|Communication:Soft Skill:Beginner:6|PostgreSQL:Database:Expert:5|Java:Programming:Advanced:11|Figma:Tool:Advanced:2
+sofia.patel49@mail.com,Sofia,Patel,+1-555-6932,Job Board,Austin,United States,AMER,2024-07-31,Kubernetes:Tool:Intermediate:11|JavaScript:Programming:Beginner:10|AWS:Cloud:Beginner:2|ETL:Data:Advanced:10|PostgreSQL:Database:Advanced:8
+omar.smith50@mail.com,Omar,Smith,+1-555-5065,Company Website,London,United Kingdom,EMEA,2024-12-29,Problem Solving:Soft Skill:Intermediate:8|AWS:Cloud:Expert:5|Communication:Soft Skill:Advanced:1
+pavel.hansen51@mail.com,Pavel,Hansen,+1-555-4251,Recruiter Outreach,Toronto,Canada,AMER,2024-08-20,AWS:Cloud:Intermediate:1|Figma:Tool:Intermediate:4|Docker:Tool:Beginner:12
+aisha.ivanov52@mail.com,Aisha,Ivanov,+1-555-8677,Job Board,Berlin,Germany,EMEA,2024-10-17,Leadership:Soft Skill:Intermediate:5|AWS:Cloud:Beginner:6|SQL:Database:Advanced:1|PostgreSQL:Database:Beginner:2|Figma:Tool:Expert:10
+yuki.costa53@mail.com,Yuki,Costa,+1-555-7634,Referral,Berlin,Germany,EMEA,2024-10-18,Problem Solving:Soft Skill:Beginner:6|AWS:Cloud:Advanced:9|MongoDB:Database:Beginner:6
+lucas.haddad54@mail.com,Lucas,Haddad,+1-555-1005,University Fair,Bangalore,India,APAC,2025-01-09,ETL:Data:Intermediate:8|Problem Solving:Soft Skill:Advanced:7|AWS:Cloud:Expert:0
+mia.kim55@mail.com,Mia,Kim,+1-555-7545,Job Board,Warsaw,Poland,EMEA,2024-11-24,Communication:Soft Skill:Intermediate:8|SQL:Database:Beginner:6|Django:Framework:Beginner:8
+ethan.hansen56@mail.com,Ethan,Hansen,+1-555-8117,Job Board,London,United Kingdom,EMEA,2024-12-12,Leadership:Soft Skill:Intermediate:5|Communication:Soft Skill:Beginner:6|MongoDB:Database:Expert:4|Python:Programming:Advanced:7
+sofia.dubois57@mail.com,Sofia,Dubois,+1-555-8063,Recruiter Outreach,Bangalore,India,APAC,2024-11-29,Leadership:Soft Skill:Advanced:6|React:Framework:Expert:2|MongoDB:Database:Intermediate:2
+hugo.dubois58@mail.com,Hugo,Dubois,+1-555-7998,Job Board,Bangalore,India,APAC,2024-11-11,ETL:Data:Advanced:4|Communication:Soft Skill:Advanced:6|React:Framework:Beginner:1|Python:Programming:Beginner:7
+viktor.kowalski59@mail.com,Viktor,Kowalski,+1-555-9956,LinkedIn,Berlin,Germany,EMEA,2024-10-18,React:Framework:Beginner:6|PostgreSQL:Database:Advanced:2|Spring:Framework:Intermediate:11|Leadership:Soft Skill:Beginner:9
